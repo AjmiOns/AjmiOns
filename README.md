@@ -31,34 +31,6 @@ Every claim I make is backed by a repository you can open.
 
 <div align="center">
 
-### 🔮 Featured
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h4>🎨 <a href="https://github.com/AjmiOns/art-gallery-aws">Art Gallery on AWS</a></h4>
-      <sub>Marketplace for artists and buyers on a multi-AZ architecture, built and destroyed with Terraform.</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-efe6ff?style=flat-square&logo=nextdotjs&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/NestJS-e4d8ff?style=flat-square&logo=nestjs&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/Terraform-d4c2fc?style=flat-square&logo=terraform&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/AWS-c9b3fa?style=flat-square&logo=amazonwebservices&logoColor=4a3478" />
-    </td>
-    <td align="center" width="50%">
-      <h4>🎬 <a href="https://github.com/AjmiOns/CineBot-AI">CineBot AI</a></h4>
-      <sub>Movie assistant recommending films through conversation, powered by a hybrid RAG pipeline.</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Laravel-efe6ff?style=flat-square&logo=laravel&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/FastAPI-e4d8ff?style=flat-square&logo=fastapi&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/FAISS-d4c2fc?style=flat-square&logoColor=4a3478" />
-      <img src="https://img.shields.io/badge/Docker-c9b3fa?style=flat-square&logo=docker&logoColor=4a3478" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
 
 <div align="center">
 
