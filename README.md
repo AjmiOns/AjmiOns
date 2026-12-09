@@ -19,7 +19,7 @@ Every claim I make is backed by a repository you can open.<br/>
 <b>✦ Toolbox ✦</b><br/>
 
 <img height="36" src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,py,ts,nestjs,nextjs,fastapi,laravel,postgres&perline=12&theme=light" /><br/>
-<sub>Currently preparing: AWS Cloud Practitioner · AWS Solutions Architect Associate</sub>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:b69cf5,50:d4c2fc,100:efe6ff&height=40&section=footer" alt="footer" />
 
