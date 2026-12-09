@@ -11,11 +11,12 @@
 [![Email](https://img.shields.io/badge/Email-c9b3fa?style=for-the-badge&logo=gmail&logoColor=4a3478&labelColor=efe6ff&label=%E2%9C%A6)](mailto:ajmions241@gmail.com)
 
 <b>✦ hello, I'm Ons ✦</b><br/>
+
 I design cloud infrastructure that is <b>reproducible, highly available and documented</b>.<br/>
 Every claim I make is backed by a repository you can open.<br/>
 <sub><i>"Don't take my word for it. Read the code."</i></sub>
 
-<b>🌸 Toolbox</b><br/>
+<b>✦ Toolbox ✦</b><br/>
 <img height="36" src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,py,ts,nestjs,nextjs,fastapi,laravel,postgres&perline=12&theme=light" /><br/>
 <sub>Currently preparing: AWS Cloud Practitioner · AWS Solutions Architect Associate</sub>
 
